@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SilverRemit | Dashboard</title>
+  <link rel="stylesheet" href="./css/main.min.css">
+
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1 class="header__logo">⚡SilverRemit</h1>
+    <div class="header__transaction">📄 Transaction</div>
+    <div class="header__user">
+      <div class="header__avatar">AO</div>
+      <span>Adam Olive</span>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <ul class="sidebar__menu">
+      <li class="sidebar__item">
+        <a class="sidebar__link"><span> 📊 Dashboard</span></a>
+      </li>
+      <li class="sidebar__item">
+        <a href="#" class="sidebar__link">👥 Customers</a>
+      </li>
+      <li class="sidebar__item">
+        <a href="#" class="sidebar__link sidebar__link--active">💳 Transactions</a>
+      </li>
+      <li class="sidebar__item">
+        <a href="#" class="sidebar__link"> 🔄 Conversions </a>
+      </li>
+      <li class="sidebar__item">
+        <a class="sidebar__link">⚙️ Admin Mgmt</a>
+      </li>
+    </ul>
+    <div class="sidebar__logout">
+      <a href="#" class="sidebar__link"><span>Log out</span></a>
+    </div>
+  </nav>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <a href="#" class="tabs__link tabs__link--active">Added</a>
+    <a href="#" class="tabs__link">Converted</a>
+    <a href="#" class="tabs__link">Transfers</a>
+    <a href="#" class="tabs__link">Bill payments</a>
+  </div>
+
+  <!-- CARDS -->
+  <div class="cards">
+    <div class="cards__item">
+      <div class="cards__value">35,862</div>
+      <div class="cards__label">💰 Total Fundings</div>
+    </div>
+    <div class="cards__item">
+      <div class="cards__value">35,862</div>
+      <div class="cards__label">✅ Successful Funding</div>
+    </div>
+    <div class="cards__item">
+      <div class="cards__value">35,862</div>
+      <div class="cards__label">❌ Failed Funding</div>
+    </div>
+  </div>
+
+  <!-- TRANSACTION TABLE -->
+  <div class="table-container">
+    <div class="table-container__head">
+      <div class="table-container__src">
+        <input type="text" placeholder="🔍 Search by name or account details" class="table-container__search">
+        <button class="table-container__filter-btn">⚙️ Filter</button>
+      </div>
+      <div style="display: flex; gap: 10px;">
+        <button class="table-container__export-btn">Export PDF 📥</button>
+      </div>
+    </div>
+
+    <table class="transaction-table">
+      <thead>
+        <tr>
+          <th class="transaction-table__th">Transaction ID</th>
+          <th class="transaction-table__th">Customer ID</th>
+          <th class="transaction-table__th">Amount</th>
+          <th class="transaction-table__th">Currency</th>
+          <th class="transaction-table__th">Channel</th>
+          <th class="transaction-table__th">Status</th>
+          <th class="transaction-table__th">Date</th>
+          <th class="transaction-table__th"></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="transaction-table__row">
+          <td class="transaction-table__td">TXN001234</td>
+          <td class="transaction-table__td">
+            <div class="customer-info">
+              <div class="customer-info__avatar">SA</div>
+              <div class="customer-info__details">
+                <div class="customer-info__name">Sarah Adams</div>
+                <div class="customer-info__code">SM_4425017810</div>
+              </div>
+            </div>
+          </td>
+          <td class="transaction-table__td transaction-table__amount">₦250,000</td>
+          <td class="transaction-table__td">
+            <div class="transaction-table__flag">
+              <div class="transaction-table__flag--gbp"></div> GBP
+            </div>
+          </td>
+          <td class="transaction-table__td transaction-table__channel">Credit Card</td>
+          <td class="transaction-table__td"><span class="transaction-table__status transaction-table__status--pending">Pending</span></td>
+          <td class="transaction-table__td transaction-table__date">10 Mar 2025, 09:56</td>
+          <td class="transaction-table__td"><span class="transaction-table__action">→</span></td>
+        </tr>
+
+        <!-- (Repeat rows as in your original code, just renamed for BEM) -->
+      </tbody>
+      <tbody>
+        <tr class="transaction-table__row">
+          <td class="transaction-table__td">TXN001234</td>
+          <td class="transaction-table__td">
+            <div class="customer-info">
+              <div class="customer-info__avatar">SA</div>
+              <div class="customer-info__details">
+                <div class="customer-info__name">Sarah Adams</div>
+                <div class="customer-info__code">SM_4425017810</div>
+              </div>
+            </div>
+          </td>
+          <td class="transaction-table__td transaction-table__amount">₦250,000</td>
+          <td class="transaction-table__td">
+            <div class="transaction-table__flag">
+              <div class="transaction-table__flag--gbp"></div> GBP
+            </div>
+          </td>
+          <td class="transaction-table__td transaction-table__channel">Credit Card</td>
+          <td class="transaction-table__td"><span class="transaction-table__status transaction-table__status--pending">Pending</span></td>
+          <td class="transaction-table__td transaction-table__date">10 Mar 2025, 09:56</td>
+          <td class="transaction-table__td"><span class="transaction-table__action">→</span></td>
+        </tr>
+
+       
+      </tbody>
+      <tbody>
+        <tr class="transaction-table__row">
+          <td class="transaction-table__td">TXN001234</td>
+          <td class="transaction-table__td">
+            <div class="customer-info">
+              <div class="customer-info__avatar">SA</div>
+              <div class="customer-info__details">
+                <div class="customer-info__name">Sarah Adams</div>
+                <div class="customer-info__code">SM_4425017810</div>
+              </div>
+            </div>
+          </td>
+          <td class="transaction-table__td transaction-table__amount">₦250,000</td>
+          <td class="transaction-table__td">
+            <div class="transaction-table__flag">
+              <div class="transaction-table__flag--ngn"></div> NGN
+            </div>
+          </td>
+          <td class="transaction-table__td transaction-table__channel">Credit Card</td>
+          <td class="transaction-table__td"><span class="transaction-table__status transaction-table__status--successful">Successful</span></td>
+          <td class="transaction-table__td transaction-table__date">10 Mar 2025, 09:56</td>
+          <td class="transaction-table__td"><span class="transaction-table__action">→</span></td>
+        </tr>
+
+
+      </tbody>
+      <tbody>
+        <tr class="transaction-table__row">
+          <td class="transaction-table__td">TXN001234</td>
+          <td class="transaction-table__td">
+            <div class="customer-info">
+              <div class="customer-info__avatar">SA</div>
+              <div class="customer-info__details">
+                <div class="customer-info__name">Sarah Adams</div>
+                <div class="customer-info__code">SM_4425017810</div>
+              </div>
+            </div>
+          </td>
+          <td class="transaction-table__td transaction-table__amount">₦250,000</td>
+          <td class="transaction-table__td">
+            <div class="transaction-table__flag">
+              <div class="transaction-table__flag--ngn"></div> NGN
+            </div>
+          </td>
+          <td class="transaction-table__td transaction-table__channel">Credit Card</td>
+          <td class="transaction-table__td"><span class="transaction-table__status transaction-table__status--pending">Pending</span></td>
+          <td class="transaction-table__td transaction-table__date">10 Mar 2025, 09:56</td>
+          <td class="transaction-table__td"><span class="transaction-table__action">→</span></td>
+        </tr>
+
+        <!-- (Repeat rows as in your original code, just renamed for BEM) -->
+      </tbody>
+    </table>
+
+    <!-- FOOTER -->
+    <div class="table-footer">
+      <div class="table-footer__info">Show 10 of 15,833</div>
+      <div class="table-footer__controls">
+        <button class="table-footer__btn">‹</button>
+        <button class="table-footer__btn table-footer__btn--active">1</button>
+        <button class="table-footer__btn">2</button>
+        <button class="table-footer__btn">3</button>
+        <button class="table-footer__btn">...</button>
+        <button class="table-footer__btn">35</button>
+        <button class="table-footer__btn">›</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
